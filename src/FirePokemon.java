@@ -29,7 +29,7 @@ public class FirePokemon extends Pokemon {
 				enemy.setHp(enemy.getHp() - damageTotal);
 				break;
 
-			case "electric":
+			case "fire":
 				damageTotal = Math.round(damageBase * name.getMpBadAgainst());
 				System.out.println("It's not very effective...");
 				System.out.println(enemy.getName() + " lost " + damageTotal + " HP!");
@@ -65,7 +65,7 @@ public class FirePokemon extends Pokemon {
 				enemy.setHp(enemy.getHp() - damageTotal);
 				break;
 
-			case "electric":
+			case "fire":
 				damageTotal = Math.round(damageBase * name.getMpBadAgainst());
 				System.out.println("It's not very effective...");
 				System.out.println(enemy.getName() + " lost " + damageTotal + " HP!");
@@ -101,7 +101,7 @@ public class FirePokemon extends Pokemon {
 				enemy.setHp(enemy.getHp() - damageTotal);
 				break;
 
-			case "electric":
+			case "fire":
 				damageTotal = Math.round(damageBase * name.getMpBadAgainst());
 				System.out.println("It's not very effective...");
 				System.out.println(enemy.getName() + " lost " + damageTotal + " HP!");
@@ -137,7 +137,7 @@ public class FirePokemon extends Pokemon {
 				enemy.setHp(enemy.getHp() - damageTotal);
 				break;
 
-			case "electric":
+			case "fire":
 				damageTotal = Math.round(damageBase * name.getMpBadAgainst());
 				System.out.println("It's not very effective...");
 				System.out.println(enemy.getName() + " lost " + damageTotal + " HP!");
