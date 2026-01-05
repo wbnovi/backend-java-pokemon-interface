@@ -34,9 +34,13 @@ public abstract class Pokemon {
 		return hp;
 	}
 
+//	setHp method
+//	set 0 if hp < 0, set maxHp if > maxHp
 	public void setHp(int hp) {
 		if (hp < 0) {
 			this.hp = 0;
+		} else if (hp > this.getMaxHp()) {
+			this.hp = this.getMaxHp();
 		} else {
 			this.hp = hp;
 		}
@@ -72,6 +76,16 @@ public abstract class Pokemon {
 
 	public int getMaxHp() {
 		return maxHp;
+	}
+
+	public int returnMin(int i, int j) {
+		if (i == j) {
+			return i;
+		} else if (i > j) {
+			return j;
+		} else {
+			return i;
+		}
 	}
 }
 

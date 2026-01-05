@@ -106,8 +106,8 @@ public class ElectricPokemon extends Pokemon {
 			case "electric":
 				damageTotal = Math.round(damageBase * name.getMpBadAgainst());
 				System.out.println("It's not very effective...");
-				System.out.println(enemy.getName() + " lost " + damageTotal + " HP!");
-				enemy.setHp(enemy.getHp() - damageTotal);
+				System.out.println(enemy.getName() + " gained " + damageTotal + " HP!");
+				enemy.setHp(enemy.getHp() + damageTotal);
 				break;
 
 			default:
@@ -118,6 +118,9 @@ public class ElectricPokemon extends Pokemon {
 				break;
 		}
 		System.out.println(enemy.getName() + " has " + enemy.getHp() + " HP left");
+		name.setHp(name.getHp() + damageTotal);
+		System.out.println(enemy.getName() + " gained " + damageTotal + " HP!");
+		System.out.println(name.getName() + " has " + name.getHp() + " HP left");
 	}
 
 	void voltTackle(Pokemon name, Pokemon enemy) {
